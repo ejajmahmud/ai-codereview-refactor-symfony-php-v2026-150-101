@@ -1,0 +1,8 @@
+{
+  "name": "enterprise/ai-codereview-refactor-symfony-php-v2026-150-101",
+  "description": "AI Automated Code Review & Refactoring Engine - PHP / Symfony 7 Enterprise Platform",
+  "type": "project",
+  "require": {
+    "php": "^8.2"
+  }
+}
